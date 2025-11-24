@@ -1,0 +1,253 @@
+:root {
+    --color-dark-green: #1f471f; 
+    --color-green: #4CAF50; 
+    --color-light-bg: #f4f4f9; 
+    --color-text-dark: #333; 
+    --color-white: #fff;
+    --color-card-border: #ddd;
+    --padding-section: 60px 0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-text-dark);
+    line-height: 1.6;
+    background-color: var(--color-white);
+    padding-top: 60px; 
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-green);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-dark-green);
+}
+
+.navbar {
+    position: fixed; 
+    top: 0;
+    width: 100%;
+    background-color: var(--color-dark-green); 
+    color: var(--color-white); 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: var(--color-white);
+}
+
+.navbar a {
+    color: var(--color-white);
+    margin-left: 25px;
+    font-weight: 400;
+}
+
+.navbar a:hover {
+    color: var(--color-green);
+}
+
+.menu-toggle {
+    display: none; 
+    background: none;
+    border: none;
+    color: var(--color-white);
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+.hero {
+    background: linear-gradient(rgba(31, 71, 31, 0.8), rgba(31, 71, 31, 0.8));
+    background-size: cover;
+    background-position: center;
+    color: var(--color-white);
+    padding: 90px 0 100px; 
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero .subtitle {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: var(--color-green);
+    color: var(--color-white);
+    padding: 10px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-cta:hover {
+    background-color: #3e8e41; 
+}
+
+.content-section {
+    padding: var(--padding-section);
+    border-bottom: 1px solid #eee;
+}
+
+.light-bg {
+    background-color: var(--color-light-bg);
+}
+
+.content-section h2 {
+    font-size: 2em;
+    color: var(--color-dark-green);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.content-section h3 {
+    color: var(--color-green);
+    margin-top: 15px;
+}
+
+.subsection-title {
+    font-size: 1.5em;
+    text-align: left;
+    margin: 40px 0 20px 0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--color-green);
+}
+
+.columns {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.column {
+    flex: 1;
+}
+
+.law-cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.law-card {
+    background-color: var(--color-white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid var(--color-green); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.law-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.law-card h4 {
+    color: var(--color-dark-green);
+    font-size: 1.25em;
+    margin-bottom: 10px;
+    border-bottom: 1px dashed var(--color-card-border);
+    padding-bottom: 5px;
+}
+
+.law-card.national.highlight {
+    border: 2px solid var(--color-dark-green);
+    border-left: 8px solid var(--color-dark-green);
+    background-color: #e8f5e9; 
+}
+
+.footer {
+    background-color: #000; 
+    color: var(--color-white); 
+    padding: 30px 0;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+    
+    body {
+        padding-top: 55px; 
+    }
+
+    .navbar-content {
+        flex-wrap: wrap;
+    }
+
+    #nav-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--color-dark-green);
+        padding: 10px 0;
+    }
+
+    #nav-menu.active {
+        display: flex; 
+    }
+
+    .navbar a {
+        margin: 10px 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding-bottom: 5px;
+    }
+    
+    .menu-toggle {
+        display: block; 
+    }
+
+    .hero {
+        padding: 80px 0 50px;
+    }
+    
+    .hero h1 {
+        font-size: 2.2em;
+    }
+
+    .columns {
+        flex-direction: column;
+    }
+    
+    .law-cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    .subsection-title {
+        text-align: center;
+    }
+}
